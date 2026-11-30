@@ -407,12 +407,12 @@
 </p>
 
 <!-- START_SECTION:activity -->
-- `2026.11.29` · `PR #21` — [Merged Pull Request #21](https://github.com/AlkaidSTART/Elonga/pull/21) in **[AlkaidSTART/Elonga](https://github.com/AlkaidSTART/Elonga)**
-- `2026.11.29` · `PR #20` — [Merged Pull Request #20](https://github.com/AlkaidSTART/Elonga/pull/20) in **[AlkaidSTART/Elonga](https://github.com/AlkaidSTART/Elonga)**
-- `2026.11.29` · `BRANCH` — Created `fix/website-hero-scroll-bleed` in **[AlkaidSTART/Elonga](https://github.com/AlkaidSTART/Elonga)**
-- `2026.11.29` · `PR #19` — [Merged Pull Request #19](https://github.com/AlkaidSTART/Elonga/pull/19) in **[AlkaidSTART/Elonga](https://github.com/AlkaidSTART/Elonga)**
-- `2026.11.29` · `PR #18` — [Merged Pull Request #18](https://github.com/AlkaidSTART/Elonga/pull/18) in **[AlkaidSTART/Elonga](https://github.com/AlkaidSTART/Elonga)**
-- `2026.11.29` · `PR #17` — [Merged Pull Request #17](https://github.com/AlkaidSTART/Elonga/pull/17) in **[AlkaidSTART/Elonga](https://github.com/AlkaidSTART/Elonga)**
+- `2026.11.30` · `PR #6617` — [Opened Pull Request #6617](https://github.com/thedotmack/claude-mem/pull/6617) in **[thedotmack/claude-mem](https://github.com/thedotmack/claude-mem)**
+- `2026.11.30` · `PR #6601` — [Opened Pull Request #6601](https://github.com/thedotmack/claude-mem/pull/6601) in **[thedotmack/claude-mem](https://github.com/thedotmack/claude-mem)**
+- `2026.11.30` · `PR #6600` — [Opened Pull Request #6600](https://github.com/thedotmack/claude-mem/pull/6600) in **[thedotmack/claude-mem](https://github.com/thedotmack/claude-mem)**
+- `2026.11.30` · `PR #6599` — [Opened Pull Request #6599](https://github.com/thedotmack/claude-mem/pull/6599) in **[thedotmack/claude-mem](https://github.com/thedotmack/claude-mem)**
+- `2026.11.30` · `PR #6598` — [Opened Pull Request #6598](https://github.com/thedotmack/claude-mem/pull/6598) in **[thedotmack/claude-mem](https://github.com/thedotmack/claude-mem)**
+- `2026.11.30` · `PR #6597` — [Opened Pull Request #6597](https://github.com/thedotmack/claude-mem/pull/6597) in **[thedotmack/claude-mem](https://github.com/thedotmack/claude-mem)**
 <!-- END_SECTION:activity -->
 
 </td>
