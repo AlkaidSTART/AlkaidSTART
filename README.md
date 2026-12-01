@@ -407,12 +407,12 @@
 </p>
 
 <!-- START_SECTION:activity -->
-- `2026.11.30` · `PR #6617` — [Opened Pull Request #6617](https://github.com/thedotmack/claude-mem/pull/6617) in **[thedotmack/claude-mem](https://github.com/thedotmack/claude-mem)**
-- `2026.11.30` · `PR #6601` — [Opened Pull Request #6601](https://github.com/thedotmack/claude-mem/pull/6601) in **[thedotmack/claude-mem](https://github.com/thedotmack/claude-mem)**
-- `2026.11.30` · `PR #6600` — [Opened Pull Request #6600](https://github.com/thedotmack/claude-mem/pull/6600) in **[thedotmack/claude-mem](https://github.com/thedotmack/claude-mem)**
-- `2026.11.30` · `PR #6599` — [Opened Pull Request #6599](https://github.com/thedotmack/claude-mem/pull/6599) in **[thedotmack/claude-mem](https://github.com/thedotmack/claude-mem)**
-- `2026.11.30` · `PR #6598` — [Opened Pull Request #6598](https://github.com/thedotmack/claude-mem/pull/6598) in **[thedotmack/claude-mem](https://github.com/thedotmack/claude-mem)**
-- `2026.11.30` · `PR #6597` — [Opened Pull Request #6597](https://github.com/thedotmack/claude-mem/pull/6597) in **[thedotmack/claude-mem](https://github.com/thedotmack/claude-mem)**
+- `2026.11.30` · `PR #6599` — [Merged Pull Request #6599](https://github.com/thedotmack/claude-mem/pull/6599) in **[thedotmack/claude-mem](https://github.com/thedotmack/claude-mem)**
+- `2026.11.30` · `PR #6596` — [Merged Pull Request #6596](https://github.com/thedotmack/claude-mem/pull/6596) in **[thedotmack/claude-mem](https://github.com/thedotmack/claude-mem)**
+- `2026.11.30` · `PR #6598` — [Merged Pull Request #6598](https://github.com/thedotmack/claude-mem/pull/6598) in **[thedotmack/claude-mem](https://github.com/thedotmack/claude-mem)**
+- `2026.11.30` · `PR #6617` — [Merged Pull Request #6617](https://github.com/thedotmack/claude-mem/pull/6617) in **[thedotmack/claude-mem](https://github.com/thedotmack/claude-mem)**
+- `2026.11.30` · `PR #6600` — [Merged Pull Request #6600](https://github.com/thedotmack/claude-mem/pull/6600) in **[thedotmack/claude-mem](https://github.com/thedotmack/claude-mem)**
+- `2026.11.30` · `PR #6597` — [Merged Pull Request #6597](https://github.com/thedotmack/claude-mem/pull/6597) in **[thedotmack/claude-mem](https://github.com/thedotmack/claude-mem)**
 <!-- END_SECTION:activity -->
 
 </td>
