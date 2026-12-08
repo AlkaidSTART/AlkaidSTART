@@ -407,12 +407,12 @@
 </p>
 
 <!-- START_SECTION:activity -->
+- `2026.12.08` · `STAR` — Starred **[deepseek-ai/dsh-superagent-prototype](https://github.com/deepseek-ai/dsh-superagent-prototype)**
+- `2026.12.08` · `STAR` — Starred **[deepseek-ai/deepseek-harness](https://github.com/deepseek-ai/deepseek-harness)**
 - `2026.12.07` · `STAR` — Starred **[GeWu-academy/sourceaudit](https://github.com/GeWu-academy/sourceaudit)**
 - `2026.12.06` · `PUSH` — **[AlkaidSTART/SciCanvas](https://github.com/AlkaidSTART/SciCanvas)** (`main`)
 - `2026.12.05` · `PUSH` — **[AlkaidSTART/homework](https://github.com/AlkaidSTART/homework)** (`main`)
 - `2026.12.05` · `PUSH` — **[AlkaidSTART/homework](https://github.com/AlkaidSTART/homework)** (`mmm`)
-- `2026.12.04` · `STAR` — Starred **[dickwu/apple-design-skill](https://github.com/dickwu/apple-design-skill)**
-- `2026.12.04` · `PUSH` — **[AlkaidSTART/homework](https://github.com/AlkaidSTART/homework)** (`main`)
 <!-- END_SECTION:activity -->
 
 </td>
