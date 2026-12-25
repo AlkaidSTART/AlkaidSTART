@@ -410,8 +410,8 @@
 - `2026.12.24` · `STAR` — Starred **[nextlevelbuilder/ui-ux-pro-max-skill](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill)**
 - `2026.12.24` · `STAR` — Starred **[Leonxlnx/taste-skill](https://github.com/Leonxlnx/taste-skill)**
 - `2026.12.24` · `STAR` — Starred **[yikart/AiToEarn](https://github.com/yikart/AiToEarn)**
-- `2026.12.22` · `STAR` — Starred **[AlkaidSTART/offer](https://github.com/AlkaidSTART/offer)**
-- `2026.12.22` · `BRANCH` — Created `main` in **[AlkaidSTART/offer](https://github.com/AlkaidSTART/offer)**
+- `2026.12.22` · `STAR` — Starred **[AlkaidSTART/offerbird](https://github.com/AlkaidSTART/offerbird)**
+- `2026.12.22` · `BRANCH` — Created `main` in **[AlkaidSTART/offerbird](https://github.com/AlkaidSTART/offerbird)**
 - `2026.12.22` · `STAR` — Starred **[cloudwego/eino](https://github.com/cloudwego/eino)**
 <!-- END_SECTION:activity -->
 
