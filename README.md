@@ -407,12 +407,12 @@
 </p>
 
 <!-- START_SECTION:activity -->
+- `2026.12.27` · `PR #2308` — [Merged Pull Request #2308](https://github.com/BaaRai/ARTEX/pull/2308) in **[BaaRai/ARTEX](https://github.com/BaaRai/ARTEX)**
+- `2026.12.27` · `PUSH` — **[AlkaidSTART/ARTEX](https://github.com/AlkaidSTART/ARTEX)** (`fix/sourceintel-go-route-middleware-handler`)
+- `2026.12.27` · `PUSH` — **[AlkaidSTART/ARTEX](https://github.com/AlkaidSTART/ARTEX)** (`fix/py-exec-drain-pipe-at-deadline`)
+- `2026.12.27` · `STAR` — Starred **[BaaRai/ARTEX](https://github.com/BaaRai/ARTEX)**
 - `2026.12.26` · `PR #2306` — [Merged Pull Request #2306](https://github.com/BaaRai/ARTEX/pull/2306) in **[BaaRai/ARTEX](https://github.com/BaaRai/ARTEX)**
 - `2026.12.26` · `PR #4238` — [Opened Pull Request #4238](https://github.com/modelcontextprotocol/python-sdk/pull/4238) in **[modelcontextprotocol/python-sdk](https://github.com/modelcontextprotocol/python-sdk)**
-- `2026.12.26` · `PR #3463` — [Opened Pull Request #3463](https://github.com/vinta/awesome-python/pull/3463) in **[vinta/awesome-python](https://github.com/vinta/awesome-python)**
-- `2026.12.26` · `BRANCH` — Created `add-requests-cache` in **[AlkaidSTART/awesome-python](https://github.com/AlkaidSTART/awesome-python)**
-- `2026.12.26` · `PR #3462` — [Opened Pull Request #3462](https://github.com/vinta/awesome-python/pull/3462) in **[vinta/awesome-python](https://github.com/vinta/awesome-python)**
-- `2026.12.26` · `PR #329` — [Opened Pull Request #329](https://github.com/luongnv89/claude-howto/pull/329) in **[luongnv89/claude-howto](https://github.com/luongnv89/claude-howto)**
 <!-- END_SECTION:activity -->
 
 </td>
