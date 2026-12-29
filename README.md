@@ -407,12 +407,12 @@
 </p>
 
 <!-- START_SECTION:activity -->
+- `2026.12.29` · `STAR` — Starred **[ml-explore/mlx-lm](https://github.com/ml-explore/mlx-lm)**
 - `2026.12.29` · `STAR` — Starred **[GeWu-academy/sourceaudit-desktop](https://github.com/GeWu-academy/sourceaudit-desktop)**
+- `2026.12.29` · `PUSH` — **[GeWu-academy/coderelay](https://github.com/GeWu-academy/coderelay)** (`main`)
 - `2026.12.29` · `PR #111` — [Merged Pull Request #111](https://github.com/GeWu-academy/coderelay/pull/111) in **[GeWu-academy/coderelay](https://github.com/GeWu-academy/coderelay)**
 - `2026.12.29` · `PR #110` — [Merged Pull Request #110](https://github.com/GeWu-academy/coderelay/pull/110) in **[GeWu-academy/coderelay](https://github.com/GeWu-academy/coderelay)**
-- `2026.12.29` · `ISSUE #84` — [fix(config): defaultAgent 禁用校验忽略未显式配置但默认启用的 a...](https://github.com/GeWu-academy/coderelay/issues/84) in **[GeWu-academy/coderelay](https://github.com/GeWu-academy/coderelay)**
-- `2026.12.29` · `ISSUE #80` — [fix(codex): 模型探测不应暴露 visibility=hide 的内部模型](https://github.com/GeWu-academy/coderelay/issues/80) in **[GeWu-academy/coderelay](https://github.com/GeWu-academy/coderelay)**
-- `2026.12.29` · `ISSUE #79` — [fix(claude): 模型探测未解析项目/local/managed settings...](https://github.com/GeWu-academy/coderelay/issues/79) in **[GeWu-academy/coderelay](https://github.com/GeWu-academy/coderelay)**
+- `2026.12.29` · `PUSH` — **[GeWu-academy/coderelay](https://github.com/GeWu-academy/coderelay)** (`dev`)
 <!-- END_SECTION:activity -->
 
 </td>
