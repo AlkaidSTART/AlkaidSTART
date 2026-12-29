@@ -407,12 +407,12 @@
 </p>
 
 <!-- START_SECTION:activity -->
-- `2026.12.28` · `STAR` — Starred **[hacksider/Deep-Live-Cam](https://github.com/hacksider/Deep-Live-Cam)**
-- `2026.12.28` · `STAR` — Starred **[NVIDIA/garak](https://github.com/NVIDIA/garak)**
-- `2026.12.28` · `STAR` — Starred **[google/GNM](https://github.com/google/GNM)**
-- `2026.12.28` · `STAR` — Starred **[Leonxlnx/cinetic](https://github.com/Leonxlnx/cinetic)**
-- `2026.12.27` · `PR #123` — [Merged Pull Request #123](https://github.com/Seeed-Projects/reBot-DevArm/pull/123) in **[Seeed-Projects/reBot-DevArm](https://github.com/Seeed-Projects/reBot-DevArm)**
-- `2026.12.27` · `PR #2308` — [Merged Pull Request #2308](https://github.com/BaaRai/ARTEX/pull/2308) in **[BaaRai/ARTEX](https://github.com/BaaRai/ARTEX)**
+- `2026.12.29` · `STAR` — Starred **[GeWu-academy/sourceaudit-desktop](https://github.com/GeWu-academy/sourceaudit-desktop)**
+- `2026.12.29` · `PR #111` — [Merged Pull Request #111](https://github.com/GeWu-academy/coderelay/pull/111) in **[GeWu-academy/coderelay](https://github.com/GeWu-academy/coderelay)**
+- `2026.12.29` · `PR #110` — [Merged Pull Request #110](https://github.com/GeWu-academy/coderelay/pull/110) in **[GeWu-academy/coderelay](https://github.com/GeWu-academy/coderelay)**
+- `2026.12.29` · `ISSUE #84` — [fix(config): defaultAgent 禁用校验忽略未显式配置但默认启用的 a...](https://github.com/GeWu-academy/coderelay/issues/84) in **[GeWu-academy/coderelay](https://github.com/GeWu-academy/coderelay)**
+- `2026.12.29` · `ISSUE #80` — [fix(codex): 模型探测不应暴露 visibility=hide 的内部模型](https://github.com/GeWu-academy/coderelay/issues/80) in **[GeWu-academy/coderelay](https://github.com/GeWu-academy/coderelay)**
+- `2026.12.29` · `ISSUE #79` — [fix(claude): 模型探测未解析项目/local/managed settings...](https://github.com/GeWu-academy/coderelay/issues/79) in **[GeWu-academy/coderelay](https://github.com/GeWu-academy/coderelay)**
 <!-- END_SECTION:activity -->
 
 </td>
