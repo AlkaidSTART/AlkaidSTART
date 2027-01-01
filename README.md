@@ -407,12 +407,12 @@
 </p>
 
 <!-- START_SECTION:activity -->
+- `2027.01.01` · `PUSH` — **[AlkaidSTART/offerbird](https://github.com/AlkaidSTART/offerbird)** (`gh-pages`)
 - `2026.12.31` · `PUSH` — **[AlkaidSTART/CreatorRelay](https://github.com/AlkaidSTART/CreatorRelay)** (`main`)
 - `2026.12.31` · `STAR` — Starred **[yushui2022/Moltskin-Browser](https://github.com/yushui2022/Moltskin-Browser)**
 - `2026.12.29` · `STAR` — Starred **[ml-explore/mlx-lm](https://github.com/ml-explore/mlx-lm)**
 - `2026.12.29` · `PUSH` — **[AlkaidSTART/CreatorRelay](https://github.com/AlkaidSTART/CreatorRelay)** (`main`)
 - `2026.12.29` · `STAR` — Starred **[GeWu-academy/sourceaudit-desktop](https://github.com/GeWu-academy/sourceaudit-desktop)**
-- `2026.12.29` · `PUSH` — **[GeWu-academy/coderelay](https://github.com/GeWu-academy/coderelay)** (`main`)
 <!-- END_SECTION:activity -->
 
 </td>
