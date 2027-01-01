@@ -407,12 +407,12 @@
 </p>
 
 <!-- START_SECTION:activity -->
-- `2027.01.01` · `PUSH` — **[AlkaidSTART/offerbird](https://github.com/AlkaidSTART/offerbird)** (`gh-pages`)
-- `2026.12.31` · `PUSH` — **[AlkaidSTART/CreatorRelay](https://github.com/AlkaidSTART/CreatorRelay)** (`main`)
-- `2026.12.31` · `STAR` — Starred **[yushui2022/Moltskin-Browser](https://github.com/yushui2022/Moltskin-Browser)**
-- `2026.12.29` · `STAR` — Starred **[ml-explore/mlx-lm](https://github.com/ml-explore/mlx-lm)**
-- `2026.12.29` · `PUSH` — **[AlkaidSTART/CreatorRelay](https://github.com/AlkaidSTART/CreatorRelay)** (`main`)
-- `2026.12.29` · `STAR` — Starred **[GeWu-academy/sourceaudit-desktop](https://github.com/GeWu-academy/sourceaudit-desktop)**
+- `2027.01.01` · `STAR` — Starred **[gre/bezier-easing](https://github.com/gre/bezier-easing)**
+- `2027.01.01` · `STAR` — Starred **[magicuidesign/magicui](https://github.com/magicuidesign/magicui)**
+- `2027.01.01` · `STAR` — Starred **[imskyleen/animate-ui](https://github.com/imskyleen/animate-ui)**
+- `2027.01.01` · `STAR` — Starred **[clauderic/dnd-kit](https://github.com/clauderic/dnd-kit)**
+- `2027.01.01` · `STAR` — Starred **[barvian/number-flow](https://github.com/barvian/number-flow)**
+- `2027.01.01` · `STAR` — Starred **[motiondivision/motion](https://github.com/motiondivision/motion)**
 <!-- END_SECTION:activity -->
 
 </td>
